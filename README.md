@@ -20,7 +20,11 @@ bron van de skills (Ponytail, mattpocock/skills)
 | `sync/controle-node.yml` | Sjabloon voor de PR-controle (typecheck, tests, build) in een Node-project. Wordt niet gesynct; je kopieert hem één keer |
 | `sync/deploy-rsync.yml` | Sjabloon voor de deploy naar de eigen server (rsync over SSH, met rooktest). Wordt niet gesynct; je kopieert hem één keer naar `.github/workflows/deploy.yml` |
 
-## De basis in een project zetten
+## Een nieuw project beginnen
+
+Maak de repo met **Use this template** vanuit [project-sjabloon](https://github.com/lexdenotter/project-sjabloon). Daar staat de basis al in, met de sync, de PR-controle en de deploy. De README van het sjabloon noemt wat je daarna nog met de hand moet doen. Het sjabloon heeft zelf ook de sync-workflow, en blijft zo bij.
+
+## De basis in een bestaand project zetten
 
 Vraag Claude in het project: "zet de claude-basis erin". De stappen:
 
